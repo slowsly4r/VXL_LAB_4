@@ -1,0 +1,5 @@
+input_reading.c:39:6:button_reading_init	16	static
+input_reading.c:50:6:button_reading	16	static
+input_reading.c:70:15:is_button_pressed	16	static
+input_reading.c:75:15:is_button_pressed_1s	16	static
+input_reading.c:80:13:get_button_event	16	static

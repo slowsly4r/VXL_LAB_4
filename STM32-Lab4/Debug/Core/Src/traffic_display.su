@@ -1,0 +1,4 @@
+traffic_display.c:23:6:traffic_display_init	8	static
+traffic_display.c:27:6:traffic_display_load_buffer	4	static
+traffic_display.c:36:6:traffic_display_store_buffer	16	static
+traffic_display.c:40:6:set_traffic_light_pins	24	static

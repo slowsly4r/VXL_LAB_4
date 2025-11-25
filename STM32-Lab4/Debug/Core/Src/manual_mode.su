@@ -1,0 +1,4 @@
+manual_mode.c:20:13:blink_leds	8	static
+manual_mode.c:26:13:revert_to_auto_mode	16	static
+manual_mode.c:36:6:manual_mode_init	16	static
+manual_mode.c:51:6:manual_mode_fsm	16	static

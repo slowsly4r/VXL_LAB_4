@@ -1,0 +1,8 @@
+led_display.c:21:6:update_all_clock_buffer	16	static
+led_display.c:28:6:update_vertical_clock_buffer	16	static
+led_display.c:33:6:update_horizontal_clock_buffer	16	static
+led_display.c:38:6:update_vertical_clock_buffer_error_mode	4	static
+led_display.c:42:6:ledClear	8	static
+led_display.c:46:6:display7SEG	48	static
+led_display.c:71:6:update7SEG	16	static
+led_display.c:99:6:update7SEG_scan	8	static

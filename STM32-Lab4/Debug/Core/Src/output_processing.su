@@ -1,0 +1,4 @@
+output_processing.c:25:13:get_button_event	16	static
+output_processing.c:46:13:update_7seg	8	static
+output_processing.c:53:13:blink_leds	16	static
+output_processing.c:59:6:fsm_for_output_processing	16	static
