@@ -105,8 +105,8 @@ int main(void)
   traffic_display_store_buffer(1, 2);
   traffic_display_store_buffer(2, 8);
   traffic_display_load_buffer();
-  SCH_Add_Task(timerRun, 0, 1);
-  SCH_Add_Task(button_reading, 0, 1);
+  //SCH_Add_Task(timerRun, 0, 1);
+  //SCH_Add_Task(button_reading, 0, 1);
   SCH_Add_Task(Task_FSM_Run, 0, 1);
   SCH_Add_Task(Task_7SEG_Scan, 0, 5);
   SCH_Add_Task(Task_Blink_Led, 0, 100);
@@ -259,6 +259,8 @@ static void MX_GPIO_Init(void)
 void HAL_TIM_PeriodElapsedCallback ( TIM_HandleTypeDef * htim )
 {
 	SCH_Update();
+	timerRun();
+	button_reading();
 }
 /* USER CODE END 4 */
 
